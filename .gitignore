@@ -1,0 +1,77 @@
+# ---------------------------------------------------------------------------
+# Gradle / build output
+# ---------------------------------------------------------------------------
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+# Kotlin 2.x compiler/daemon data
+.kotlin/
+# Native builds
+.externalNativeBuild/
+.cxx/
+
+# ---------------------------------------------------------------------------
+# Local configuration & secrets (never commit)
+# ---------------------------------------------------------------------------
+local.properties
+secrets.properties
+.env
+*.env
+# Signing keys
+*.jks
+*.keystore
+keystore.properties
+# Play Console service account / other credentials
+*service-account*.json
+# Uncomment if you don't want to commit Firebase config
+# google-services.json
+
+# ---------------------------------------------------------------------------
+# Android Studio / IntelliJ
+# ---------------------------------------------------------------------------
+*.iml
+*.ipr
+*.iws
+out/
+captures/
+# Ignore everything in .idea except settings worth sharing with the team
+/.idea/*
+!/.idea/codeStyles/
+!/.idea/inspectionProfiles/
+!/.idea/dictionaries/
+!/.idea/.name
+
+# ---------------------------------------------------------------------------
+# Build artifacts
+# ---------------------------------------------------------------------------
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+output-metadata.json
+/release/
+/debug/
+
+# ---------------------------------------------------------------------------
+# Logs, profiling, misc
+# ---------------------------------------------------------------------------
+*.log
+*.hprof
+*.trace
+*.tmp
+*.bak
+
+# ---------------------------------------------------------------------------
+# OS files
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ---------------------------------------------------------------------------
+# Xcode (the project itself is generated from iosApp/project.yml)
+# ---------------------------------------------------------------------------
+/iosApp/*.xcodeproj/
+xcuserdata/
+DerivedData/

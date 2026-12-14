@@ -1,0 +1,7 @@
+<resources>
+    <string name="repolist_title">Android repositories</string>
+    <string name="repolist_load_failed">Couldn\'t load repositories.\nCheck your connection and try again.</string>
+    <string name="repolist_refresh_failed">Couldn\'t refresh. Showing saved repositories.</string>
+    <string name="repolist_empty">No repositories found.</string>
+    <string name="repolist_stars">★ %1$d</string>
+</resources>

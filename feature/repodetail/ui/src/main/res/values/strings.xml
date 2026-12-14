@@ -1,0 +1,12 @@
+<resources>
+    <string name="repodetail_title">Repository</string>
+    <string name="repodetail_back">Back</string>
+    <string name="repodetail_load_failed">Couldn\'t load this repository. Check your connection and try again.</string>
+    <string name="repodetail_no_description">No description.</string>
+    <string name="repodetail_stars">Stars</string>
+    <string name="repodetail_forks">Forks</string>
+    <string name="repodetail_open_issues">Open issues</string>
+    <string name="repodetail_language">Language</string>
+    <string name="repodetail_snackbar_confirm">Yes, it\'s %s!</string>
+    <string name="repodetail_snackbar_stop_clicking">Hey, stop clicking that!</string>
+</resources>
